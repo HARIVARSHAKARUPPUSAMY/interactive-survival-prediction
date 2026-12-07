@@ -1,0 +1,6 @@
+{
+  "name": "Titanic Survival Prediction",
+  "description": "Machine Learning Based Survival Analysis and interactive passenger survival prediction dashboard trained on the Titanic passenger manifest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
